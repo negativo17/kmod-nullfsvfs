@@ -20,7 +20,7 @@
 %{!?kversion: %global kversion %(uname -r)}
 
 Name:           kmod-%{kmod_name}
-Version:        0.28
+Version:        0.29
 Release:        1%{?dist}
 Summary:        A virtual file system that behaves like /dev/null
 License:        GPLv3+
@@ -135,6 +135,9 @@ fi
 %endif
 
 %changelog
+* Thu Dec 24 2026 Simone Caronni <negativo17@gmail.com> - 0.29-1
+- Update to 0.29.
+
 * Mon Nov 16 2026 Simone Caronni <negativo17@gmail.com> - 0.28-1
 - Update to 0.28.
 - Fix build on EL 10.3+.
